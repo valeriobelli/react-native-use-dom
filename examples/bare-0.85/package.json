@@ -17,7 +17,7 @@
 		"react-native-use-dom": "workspace:*"
 	},
 	"devDependencies": {
-		"@babel/core": "^7.25.2",
+		"@babel/core": "^7.29.13",
 		"@babel/preset-env": "^7.25.3",
 		"@babel/runtime": "^7.25.0",
 		"@react-native-community/cli": "20.1.0",
