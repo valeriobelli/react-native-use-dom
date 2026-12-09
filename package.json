@@ -20,7 +20,7 @@
 		"release": "pnpm build && changeset publish"
 	},
 	"devDependencies": {
-		"@babel/core": "^7.29.7",
+		"@babel/core": "^7.29.13",
 		"@babel/preset-env": "^7.29.7",
 		"@babel/preset-react": "^7.29.7",
 		"@babel/preset-typescript": "^7.29.7",
@@ -29,7 +29,7 @@
 		"@changesets/config": "4.0.1",
 		"@commitlint/cli": "21.2.3",
 		"@commitlint/config-conventional": "21.2.3",
-		"@hono/node-server": "^2.1.4",
+		"@hono/node-server": "^2.1.6",
 		"@hot-updater/plugin-core": "catalog:",
 		"@hot-updater/server": "catalog:",
 		"@jest/globals": "30.5.2",
@@ -41,7 +41,7 @@
 		"@types/node": "^26.6.3",
 		"babel-jest": "30.5.2",
 		"better-sqlite3": "^13.0.3",
-		"hono": "^4.13.13",
+		"hono": "^4.13.16",
 		"hot-updater": "catalog:",
 		"jest": "30.5.2",
 		"jest-environment-jsdom": "30.5.2",
