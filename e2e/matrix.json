@@ -1,40 +1,6 @@
 {
 	"cells": [
 		{
-			"appName": "BareExample085",
-			"bundleId": "dev.reactnativeusedom.bare085",
-			"expo": null,
-			"folder": "examples/bare-0.85",
-			"id": "bare-0.85",
-			"ios": {
-				"runner": "xcode-27",
-				"xcode": "27.0"
-			},
-			"kind": "bare",
-			"ota": false,
-			"reactNative": "0.85.3",
-			"role": "blocking",
-			"slug": "bare085",
-			"support": "End of Cycle"
-		},
-		{
-			"appName": "BareExample086",
-			"bundleId": "dev.reactnativeusedom.bare086",
-			"expo": null,
-			"folder": "examples/bare-0.86",
-			"id": "bare-0.86",
-			"ios": {
-				"runner": "xcode-27",
-				"xcode": "27.0"
-			},
-			"kind": "bare",
-			"ota": false,
-			"reactNative": "0.86.3",
-			"role": "blocking",
-			"slug": "bare086",
-			"support": "Active"
-		},
-		{
 			"appName": "BareExample",
 			"bundleId": "dev.reactnativeusedom.bare087",
 			"expo": null,
@@ -45,11 +11,11 @@
 				"xcode": "27.0"
 			},
 			"kind": "bare",
-			"ota": true,
+			"ota": false,
 			"reactNative": "0.87.1",
 			"role": "blocking",
 			"slug": "bare087",
-			"support": "Active"
+			"support": "End of Cycle"
 		},
 		{
 			"appName": "BareExample088",
@@ -63,63 +29,62 @@
 			},
 			"kind": "bare",
 			"ota": false,
-			"reactNative": "0.88.0-rc.6",
+			"reactNative": "0.88.2",
 			"role": "blocking",
 			"slug": "bare088",
-			"support": "Future"
+			"support": "Active"
 		},
 		{
-			"appName": "ExpoExample56",
-			"bundleId": "dev.reactnativeusedom.expo56",
-			"expo": "56.0.24",
-			"folder": "examples/expo-56",
-			"id": "expo-56",
+			"appName": "BareExample089",
+			"bundleId": "dev.reactnativeusedom.bare089",
+			"expo": null,
+			"folder": "examples/bare-0.89",
+			"id": "bare-0.89",
 			"ios": {
-				"allowFailure": true,
-				"runner": "macos-26",
-				"xcode": "26.6"
+				"runner": "xcode-27",
+				"xcode": "27.0"
 			},
-			"kind": "expo",
-			"ota": false,
-			"reactNative": "0.85.3",
+			"kind": "bare",
+			"ota": true,
+			"reactNative": "0.89.0",
 			"role": "blocking",
-			"slug": "expo56",
-			"support": "End of Cycle"
+			"slug": "bare089",
+			"support": "Active"
 		},
 		{
-			"appName": "ReactNativeUseDomExpoExample",
-			"bundleId": "dev.reactnativeusedom.expo57",
-			"expo": "57.0.31",
-			"folder": "examples/expo-57",
-			"id": "expo-57",
+			"appName": "ExpoExample59",
+			"bundleId": "dev.reactnativeusedom.expo59",
+			"expo": "59.0.0",
+			"folder": "examples/expo-59",
+			"id": "expo-59",
 			"ios": {
 				"runner": "xcode-27",
 				"xcode": "27.0"
 			},
 			"kind": "expo",
 			"ota": true,
-			"reactNative": "0.86.3",
+			"reactNative": "0.89.0",
 			"role": "blocking",
-			"slug": "expo57",
+			"slug": "expo59",
 			"support": "Active"
 		},
 		{
-			"appName": "ExpoExample58",
-			"bundleId": "dev.reactnativeusedom.expo58",
-			"expo": "58.0.11",
-			"folder": "examples/expo-58",
-			"id": "expo-58",
+			"appName": "BareExample085",
+			"bundleId": "dev.reactnativeusedom.bare085",
+			"expo": null,
+			"folder": "examples/bare-0.85",
+			"id": "bare-0.85",
 			"ios": {
 				"runner": "xcode-27",
 				"xcode": "27.0"
 			},
-			"kind": "expo",
+			"kind": "bare",
 			"ota": false,
-			"reactNative": "0.88.0",
-			"role": "blocking",
-			"slug": "expo58",
-			"support": "Future"
+			"reactNative": "0.85.3",
+			"role": "floor",
+			"slug": "bare085",
+			"support": "Unsupported"
 		}
 	],
-	"generatedAt": "2026-10-23"
+	"generatedAt": "2026-12-11"
 }
