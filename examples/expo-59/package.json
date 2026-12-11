@@ -1,0 +1,29 @@
+{
+	"name": "expo-59",
+	"version": "0.0.1",
+	"private": true,
+	"main": "index.ts",
+	"scripts": {
+		"android": "expo run:android",
+		"ios": "expo run:ios",
+		"start": "expo start"
+	},
+	"dependencies": {
+		"@react-native-use-dom/example-app": "workspace:*",
+		"expo": "59.0.0",
+		"react": "19.3.0",
+		"react-dom": "19.3.0",
+		"react-native": "0.89.0",
+		"react-native-nitro-modules": "catalog:",
+		"react-native-safe-area-context": "~5.11.1",
+		"react-native-use-dom": "workspace:*"
+	},
+	"devDependencies": {
+		"@types/react": "~19.3.0",
+		"babel-preset-expo": "~59.0.0",
+		"typescript": "~6.0.3"
+	},
+	"engines": {
+		"node": ">=22.12.0"
+	}
+}
