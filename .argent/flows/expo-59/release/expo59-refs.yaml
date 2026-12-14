@@ -1,0 +1,3 @@
+steps:
+  - launch: { ios: dev.reactnativeusedom.expo59, android: dev.reactnativeusedom.expo59 }
+  - run: ../../shared/refs
